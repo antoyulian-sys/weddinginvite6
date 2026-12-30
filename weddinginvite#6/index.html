@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>The Wedding of Dimas &amp; Nadia</title>
+  <meta name="description" content="Undangan pernikahan digital Dimas &amp; Nadia" />
+  <meta name="theme-color" content="#F9E4E9" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prata&family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="locked">
+
+  <!-- ===================== SVG SPRITES ===================== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- gold filigree corner (top-left orientation) -->
+      <symbol id="corner" viewBox="0 0 100 100">
+        <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M6 94 V30 Q6 6 30 6 H94" />
+          <path d="M14 94 V36 Q14 14 36 14 H94" stroke-width="1.2" />
+          <path d="M6 30 Q22 30 26 44 Q30 58 18 60 Q8 60 10 50 Q12 42 20 46" />
+          <path d="M30 6 Q30 22 44 26 Q58 30 60 18 Q60 8 50 10 Q42 12 46 20" />
+          <path d="M26 26 Q34 34 44 40" stroke-width="1.4" />
+        </g>
+        <g fill="currentColor">
+          <circle cx="26" cy="26" r="4.2" />
+          <circle cx="94" cy="6" r="2.6" />
+          <circle cx="6" cy="94" r="2.6" />
+          <path d="M44 40 q8 2 10 10 q-8 -2 -10 -10z" />
+        </g>
+      </symbol>
+      <!-- 4 petal flower -->
+      <symbol id="petal4" viewBox="0 0 40 40">
+        <g fill="currentColor">
+          <path d="M20 20 C12 14 12 4 20 2 C28 4 28 14 20 20Z" />
+          <path d="M20 20 C26 12 36 12 38 20 C36 28 26 28 20 20Z" />
+          <path d="M20 20 C28 26 28 36 20 38 C12 36 12 26 20 20Z" />
+          <path d="M20 20 C14 28 4 28 2 20 C4 12 14 12 20 20Z" />
+        </g>
+        <circle cx="20" cy="20" r="3.2" fill="#fff" opacity=".85" />
+      </symbol>
+      <symbol id="i-envelope" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5 2 8.2V21a1.5 1.5 0 0 0 1.5 1.5h17A1.5 1.5 0 0 0 22 21V8.2L12 1.5Zm0 2.4 7.6 5.1-2.6 1.9V6.5H7v4.4L4.4 9 12 3.9ZM8.5 8h7v3.9L12 14.5l-3.5-2.6V8Zm-5 2.6 6 4.4-6 5.1v-9.5Zm1.2 10.4 6.1-5.2 1.2.9 1.2-.9 6.1 5.2H4.7Zm15.8-.9-6-5.1 6-4.4v9.5ZM9.5 9.5h5v1h-5v-1Zm0 2h5v1h-5v-1Z"/></symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h2.5A1.5 1.5 0 0 1 21 5.5v14a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 19.5v-14A1.5 1.5 0 0 1 4.5 4H7V2ZM5 9v10h14V9H5Zm7 8.6-.6-.5C9.1 15 8 14 8 12.7 8 11.7 8.8 11 9.7 11c.5 0 1.1.3 1.4.7.3-.4.9-.7 1.4-.7.9 0 1.7.7 1.7 1.7 0 1.3-1.1 2.3-3.4 4.4l.2.5Z"/></symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM21.9 7c-.1-1.6-.4-3-1.6-4.2C19.1 1.6 17.6 1.2 16 1.1 14.4 1 9.6 1 8 1.1c-1.6.1-3 .4-4.2 1.6S2.2 5.4 2.1 7C2 8.6 2 13.4 2.1 15c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.3 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6 1.2-1.2 1.5-2.6 1.6-4.2.1-1.6.1-6.4.1-8Zm-2.1 9.8a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7a3.3 3.3 0 0 1 1.8-1.8C7.9 3.1 10.9 3.2 12.3 3.2s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7Z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 21.5s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h14a2 2 0 0 1 2 2v1h-2V7H4v10h14v-1h2v1a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm8 4h10v6H12a3 3 0 0 1 0-6Zm0 2a1 1 0 1 0 0 2h8v-2h-8Z"/></symbol>
+      <symbol id="i-gift" viewBox="0 0 24 24"><path fill="currentColor" d="M20 7h-2.2A3 3 0 0 0 12 3.8 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1Zm-5-2a1 1 0 1 1 0 2h-2a2 2 0 0 1 2-2ZM8 6a1 1 0 0 1 1-1 2 2 0 0 1 2 2H9a1 1 0 0 1-1-1Zm-3 3h6v2H5V9Zm1 4h5v6H6v-6Zm12 6h-5v-6h5v6Zm1-8h-6V9h6v2Z"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><path fill="currentColor" d="M16 1H6a2 2 0 0 0-2 2v12h2V3h10V1Zm3 4H10a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16h-9V7h9v14Z"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></symbol>
+      <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15V9l5.8 3-5.8 3Z"/></symbol>
+      <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M4 8l8 8 8-8"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 5l7 7-7 7"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="progress" id="progress"></div>
+
+  <!-- ===================== COVER ===================== -->
+  <section class="cover" id="cover">
+    <div class="bg-mist"></div>
+    <div class="deco cover-arch-bg"><div class="orn-el" data-anim="slide-down"><img src="assets/img/arch.webp" alt="" /></div></div>
+
+    <div class="deco corner-tl"><div class="orn-el" data-anim="slide-right"><img class="animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div>
+    <div class="deco corner-tr"><div class="flip"><div class="orn-el" data-anim="slide-right"><img class="animate-loop" data-anim="lambai" data-anim-duration="4200ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div></div>
+
+    <div class="deco side-l"><img class="animate-loop" data-anim="lambai" data-orn="tree" src="assets/img/pinkbush.webp" alt="" /></div>
+    <div class="deco side-r"><img class="animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="tree" src="assets/img/pinkbush.webp" alt="" /></div>
+
+    <div class="floor">
+      <img class="f-pampas-l animate-loop" data-anim="lambai" data-orn="flower-4" src="assets/img/lily.webp" alt="" />
+      <img class="f-lily-r animate-loop" data-anim="lambai" data-anim-duration="4000ms" data-orn="flower-5" src="assets/img/lily.webp" alt="" />
+      <img class="f-bush-l animate-loop" data-anim="lambai" data-orn="flower-1" src="assets/img/pinkbush.webp" alt="" />
+      <img class="f-bouquet-r animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-2" src="assets/img/pinkbush.webp" alt="" />
+      <img class="f-peony-l animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-2" src="assets/img/peony.webp" alt="" />
+      <img class="f-peony-r animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-2" src="assets/img/peony.webp" alt="" />
+    </div>
+
+    <div class="butterfly bf-1"><img src="assets/img/butterfly.webp" alt="" /></div>
+    <div class="butterfly bf-5"><img src="assets/img/butterfly.webp" alt="" /></div>
+
+    <div class="cover-inner">
+      <div class="cover-card">
+        <div class="portrait-wrap" data-anim="fade-up">
+          <div class="oval-photo">
+            <img src="assets/img/photos/couple-cover.webp" alt="Dimas &amp; Nadia" />
+          </div>
+          <svg class="crn c1"><use href="#corner" /></svg>
+          <svg class="crn c2"><use href="#corner" /></svg>
+          <svg class="crn c3"><use href="#corner" /></svg>
+          <svg class="crn c4"><use href="#corner" /></svg>
+          <img class="seal spin-slow" src="assets/img/seal.webp" alt="" />
+        </div>
+        <div data-anim="zoom-out">
+          <div class="guest">
+            <p class="small">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+            <p class="guest-name" id="guestName">Tamu Undangan</p>
+          </div>
+          <p class="cover-intro">We invite you to The Wedding of</p>
+        </div>
+        <h1 class="cover-title" data-anim="zoom-out">Dimas &amp; Nadia</h1>
+        <div class="cover-cta" data-anim="fade">
+          <button type="button" class="btn" id="btnOpen">
+            <svg><use href="#i-envelope" /></svg> Open the Invitation
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DESKTOP LEFT PANEL ===================== -->
+  <aside class="side-panel" aria-hidden="true">
+    <div class="side-photo" data-anim="zoom-out-image"><img src="assets/img/photos/couple-cover.webp" alt="" /></div>
+    <div class="side-shade"></div>
+    <div class="side-text">
+      <p>The Wedding of</p>
+      <h2 data-anim="fade-right">Dimas &amp; Nadia</h2>
+      <p>Sabtu, 08 Mei 2027</p>
+    </div>
+    <img class="side-fl-l animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-2" src="assets/img/bunga.webp" alt="" />
+    <img class="side-fl-r animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-3" src="assets/img/bunga.webp" alt="" />
+    <img class="side-fl-r2 animate-loop" data-anim="lambai" data-anim-duration="4600ms" data-orn="flower-1" src="assets/img/" alt="" />
+  </aside>
+
+  <!-- ===================== MAIN ===================== -->
+  <main id="main">
+
+    <!-- 1. HEADER -->
+    <section class="sec header-sec bg-mist-sec" id="home">
+      <div class="deco corner-tl"><div class="orn-el" data-anim="slide-right"><img class="animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div>
+      <div class="deco corner-tr"><div class="flip"><div class="orn-el" data-anim="slide-right"><img class="animate-loop" data-anim="lambai" data-anim-duration="4200ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div></div>
+      <div class="deco side-l low"><img class="animate-loop" data-orn="tree" src="assets/img/janur.webp" alt="" /></div>
+      <div class="deco side-r low"><img class="animate-loop" data-orn="tree" src="assets/img/janur.webp" alt="" /></div>
+
+      <div class="arch-card tall">
+        <div class="arch-bg" data-anim="slide-up">
+          <span class="chain l"></span><span class="chain r"></span>
+        </div>
+        <div class="arch-content">
+          <div class="logo-wrap" data-anim="fade-up" data-anim-delay="1500">
+            <img class="gunungan animate-loop" data-anim="rotate180" data-anim-duration="4000ms" src="assets/img/gunungan.webp" alt="" />
+          </div>
+          <h2 class="hero-names" data-anim="fade-up">Dimas<span>&amp;</span>Nadia</h2>
+          <p class="hero-sub" data-anim="zoom-out" data-anim-delay="1500">Our Wedding Day</p>
+          <div class="mouse_scroll" data-anim="fade-down">
+            <span class="m_scroll_arrows unu"></span>
+            <span class="m_scroll_arrows doi"></span>
+            <span class="m_scroll_arrows trei"></span>
+          </div>
+        </div>
+      </div>
+      <div class="butterfly bf-2"><img src="assets/img/butterfly.webp" alt="" /></div>
+      <div class="butterfly bf-6"><img src="assets/img/butterfly.webp" alt="" /></div>
+
+      <div class="floor">
+        <img class="f-pampas-l data-orn="flower-4" src="assets/img/standflo.webp" alt="" />
+        <img class="f-pampas-r data-orn="flower-4" src="assets/img/standflo.webp" alt="" />
+        <img class="f-peony-r animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-3" src="assets/img/peony.webp" alt="" />
+        <img class="f-peony-l animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-3" src="assets/img/peony.webp" alt="" />
+      </div>
+    </section>
+
+    <!-- 2. COUPLE -->
+    <section class="sec couple-sec" id="couple">
+      <!-- countdown band -->
+      <div class="countdown-band">
+        <div class="band-line top"></div>
+        <div class="deco cd-tree-l"><img class="animate-loop" data-anim="lambai" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div>
+        <div class="deco cd-tree-r"><div class="flip"><img class="animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div>
+        <p class="band-label" data-anim="zoom-out">Menuju Hari Bahagia</p>
+        <div class="countdown" data-anim="fade-right" id="countdown">
+          <div class="cd"><b id="cdD">00</b><span>Days</span></div>
+          <div class="cd"><b id="cdH">00</b><span>Hours</span></div>
+          <div class="cd"><b id="cdM">00</b><span>Mins</span></div>
+          <div class="cd"><b id="cdS">00</b><span>Secs</span></div>
+        </div>
+        <div data-anim="zoom-out">
+          <a class="btn" id="btnSave" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg> Save the Date</a>
+        </div>
+        <div class="band-line bottom"></div>
+      </div>
+
+      <!-- bride & groom -->
+      <div class="couple-wrap bg-mist-sec">
+        <div class="deco fl-l1"><img class="animate-loop" data-anim="lambai" data-orn="flower-3" src="assets/img/peony.webp" alt="" /></div>
+        <div class="deco fl-r1"><img class="animate-loop" data-anim="lambai" data-anim-duration="4300ms" data-orn="flower-5" src="assets/img/lily.webp" alt="" /></div>
+        <div class="deco fl-l2"><img class="animate-loop" data-anim="lambai" data-orn="flower-3" src="assets/img/lily.webp" alt="" /></div>
+        <div class="deco fl-r2"><img class="animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-1" src="assets/img/pinkbush.webp" alt="" /></div>
+
+        <div class="capsule-card">
+          <img class="gunungan small animate-loop" data-anim="rotate180" data-anim-duration="4000ms" src="assets/img/gunungan.webp" alt="" />
+          <h2 class="title" data-anim="zoom-out">Bride &amp; Groom</h2>
+          <p data-anim="fade-up">Kami adalah sepasang manusia yang sedang berbahagia. Kami mengundang Bapak/Ibu/Saudara sekalian untuk menghadiri hari bahagia kami. Ini adalah kami</p>
+        </div>
+
+        <div class="stadium-card">
+          <div class="person">
+            <div class="portrait-wrap sm" data-anim="fade-up">
+              <div class="oval-photo"><img src="assets/img/photos/groom.webp" alt="Dimas" /></div>
+              <svg class="crn c1"><use href="#corner" /></svg>
+              <svg class="crn c2"><use href="#corner" /></svg>
+              <svg class="crn c3"><use href="#corner" /></svg>
+              <svg class="crn c4"><use href="#corner" /></svg>
+            </div>
+            <div class="couple-desc" data-anim="zoom-out">
+              <h3 class="pname">Dimas Aditya Pratama</h3>
+              <p class="pparent">Putra Pertama dari<br /><b>Bapak Hendra Wijaya</b><br />&amp;<br /><b>Ibu Ratna Sari</b></p>
+              <a class="ig" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+            </div>
+          </div>
+          <div class="amp" data-anim="fade-down">&amp;</div>
+          <div class="person">
+            <div class="portrait-wrap sm" data-anim="fade-up">
+              <div class="oval-photo"><img src="assets/img/photos/bride.webp" alt="Nadia" /></div>
+              <svg class="crn c1"><use href="#corner" /></svg>
+              <svg class="crn c2"><use href="#corner" /></svg>
+              <svg class="crn c3"><use href="#corner" /></svg>
+              <svg class="crn c4"><use href="#corner" /></svg>
+            </div>
+            <div class="couple-desc" data-anim="zoom-out">
+              <h3 class="pname">Nadia Kirana Putri</h3>
+              <p class="pparent">Putri Kedua dari<br /><b>Bapak Bambang Susilo</b><br />&amp;<br /><b>Ibu Dewi Lestari</b></p>
+              <a class="ig" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="butterfly bf-3"><img src="assets/img/butterfly.webp" alt="" /></div>
+      </div>
+    </section>
+
+    <!-- 3. STORY -->
+    <section class="sec story-sec" id="story">
+      <div class="band-line top light"></div>
+      <img class="gunungan dark" data-anim="fade-down" src="assets/img/burungpohon.webp" alt="" />
+      <div class="deco branch-l"><img class="animate-loop" data-anim="lambai" data-anim-duration="4300ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div>
+      <div class="deco branch-r"><div class="flip"><img class="animate-loop" data-anim="lambai" data-anim-duration="4300ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div>
+      <h2 class="title" data-anim="zoom-out">Our Story</h2>
+      <p class="story-text" data-anim="fade-up">Cinta tidak kenal waktu, kondisimu, berapa usiamu, dan siapa kamu. Cinta datang dengan caranya sendiri, tumbuh perlahan seperti bunga sakura yang menunggu musimnya. Dari sebuah pertemuan sederhana, kami belajar saling memahami, saling menguatkan, dan akhirnya memutuskan untuk melangkah bersama dalam ikatan suci pernikahan.</p>
+      <div class="story-pedestals">
+        <img class="ped-l animate-loop" data-orn="flower-4" src="assets/img/pedestal.webp" alt="" />
+        <img class="ped-r animate-loop" data-orn="flower-5" src="assets/img/pedestal.webp" alt="" />
+      </div>
+      <div class="floor">
+        <img class="f-bush-l animate-loop" data-anim="lambai" data-orn="flower-1" src="assets/img/pinkbush.webp" alt="" />
+        <img class="f-bouquet-c animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-2" src="assets/img/bouquet.webp" alt="" />
+        <img class="f-bush-r animate-loop" data-anim="lambai" data-orn="flower-1" src="assets/img/pinkbush.webp" alt="" />
+      </div>
+    </section>
+
+    <!-- 4. GALLERY -->
+    <section class="sec gallery-sec" id="gallery">
+      <h2 class="title" data-anim="zoom-out">Our Moments</h2>
+      <div class="carousel" id="carousel" data-anim="fade-up">
+        <div class="car-track" id="carTrack">
+          <div class="car-slide"><img src="assets/img/photos/couple-cover.webp" alt="Galeri 1" /></div>
+          <div class="car-slide"><img src="assets/img/photos/gallery-1.webp" alt="Galeri 2" /></div>
+          <div class="car-slide"><img src="assets/img/photos/gallery-2.webp" alt="Galeri 3" /></div>
+          <div class="car-slide"><img src="assets/img/photos/gallery-3.webp" alt="Galeri 4" /></div>
+          <div class="car-slide"><img src="assets/img/photos/bride.webp" alt="Galeri 5" /></div>
+          <div class="car-slide"><img src="assets/img/photos/groom.webp" alt="Galeri 6" /></div>
+        </div>
+        <button class="car-arrow prev" id="carPrev" aria-label="Sebelumnya"><svg><use href="#i-arrow"/></svg></button>
+        <button class="car-arrow next" id="carNext" aria-label="Berikutnya"><svg><use href="#i-arrow"/></svg></button>
+      </div>
+      <div class="car-dots" id="carDots"></div>
+      <div class="video-box" data-anim="fade-down" id="videoBox" data-youtube="">
+        <img src="assets/img/photos/gallery-1.webp" alt="" />
+        <button class="play" aria-label="Putar video"><svg><use href="#i-play"/></svg></button>
+      </div>
+    </section>
+
+    <!-- 5. VENUE -->
+    <section class="sec venue-sec" id="venue">
+      <div class="deco sprig-l"><img class="animate-loop" data-anim="lambai" data-orn="flower-4" src="assets/img/peony.webp" alt="" /></div>
+      <div class="deco sprig-r"><img class="animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-4" src="assets/img/peony.webp" alt="" /></div>
+      <h2 class="title" data-anim="zoom-out">Lokasi</h2>
+      <div data-anim="fade-up">
+        <p class="venue-intro">Dengan penuh rasa hormat dan memohon rahmat serta ridho Tuhan Yang Maha Esa, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir pada acara pernikahan kami yang akan diselenggarakan pada:</p>
+        <p class="venue-date">Sabtu, 08 Mei 2027</p>
+        <p class="venue-note">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+      </div>
+
+      <!-- Event 1 -->
+      <div class="event">
+        <div class="event-top">
+          <img class="event-arch" src="assets/img/arch.webp" alt="" />
+          <div class="event-time" data-anim="fade">
+            <h3>Akad Nikah</h3>
+            <p>Saturday,</p>
+            <b class="day">08</b>
+            <i class="hair"></i>
+            <p>May 2027</p>
+            <p class="hour">08:00 - 10:00 WIB</p>
+          </div>
+          <img class="ev-fl-l animate-loop" data-anim="lambai" data-anim-duration="4600ms" data-orn="flower-3" src="assets/img/pinkbush.webp" alt="" />
+          <img class="ev-fl-r animate-loop" data-anim="lambai" data-anim-duration="4600ms" data-orn="flower-3" src="assets/img/pinkbush.webp" alt="" />
+        </div>
+        <div class="event-card" data-anim="fade-up">
+          <svg class="ribbon" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M10 78 Q150 -40 290 78" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+          </svg>
+          <div class="ribbon-flowers"><svg><use href="#petal4"/></svg><svg><use href="#petal4"/></svg><svg><use href="#petal4"/></svg></div>
+          <div class="dress" data-anim="zoom-out">
+            <p class="dress-title">Dress Code :</p>
+            <p>We kindly ask that you wear these colors to our special day</p>
+            <div class="swatches">
+              <i style="--c:#F6D6DC"></i><i style="--c:#EFB8C4"></i><i style="--c:#E59AAE"></i><i style="--c:#D47A93"></i><i style="--c:#B85B78"></i>
+              <i style="--c:#FBEDE3"></i><i style="--c:#F1DCC8"></i><i style="--c:#E6C9B0"></i><i style="--c:#D9B79B"></i><i style="--c:#C8A386"></i>
+            </div>
+            <p class="small">Any kind of pastel</p>
+          </div>
+          <div class="place">
+            <div class="ribbon-venue" data-animationloop="keyframe">
+              <div data-anim="zoom-out">
+                <svg viewBox="0 0 560 560" aria-hidden="true">
+                  <g class="pin-head">
+                    <path class="st0" d="M273.3,48.3c34.1,0,66.1,13.3,90.3,37.4c24.1,24.1,37.4,56.2,37.4,90.3c0,93.4-63.7,165.3-105.8,212.8c-4.4,4.9-8.5,9.6-12.3,14c-2.9,3.4-6.3,5.2-9.5,5.2c-4.1,0-7.4-2.8-9.4-5.2c-4.6-5.3-9.4-10.7-14.5-16.5c-20.4-23-43.5-49.1-63-80c-22.1-35-34.9-69.1-39.2-104.3c-4.8-39.7,6.8-79.6,31.9-109.4c22.5-26.7,53.5-42.4,87.3-44.2C268.7,48.4,271.1,48.3,273.3,48.3 M273.3,29.3c-2.6,0-5.2,0.1-7.8,0.2c-87.5,4.6-147.7,87.9-137.1,174.9c11.7,96.3,80.1,163.3,121.1,210.8c6.8,7.8,15.3,11.8,23.8,11.8c8.6,0,17.1-3.9,23.9-11.8C338.4,367.6,420,286.7,420,176C420,95,354.3,29.3,273.3,29.3L273.3,29.3z"/>
+                    <path class="st0" d="M275.1,118c30.6,0,55.5,24.9,55.5,55.5S305.7,229,275.1,229s-55.5-24.9-55.5-55.5S244.5,118,275.1,118 M275.1,99c-41.1,0-74.5,33.3-74.5,74.5S234,248,275.1,248s74.5-33.3,74.5-74.5S316.2,99,275.1,99L275.1,99z"/>
+                  </g>
+                  <ellipse class="st1" cx="272.8" cy="437.9" rx="146.4" ry="40.9"/>
+                  <ellipse class="st0 dot" cx="273.6" cy="437.9" rx="63.1" ry="17"/>
+                </svg>
+              </div>
+            </div>
+            <h4>Masjid Agung Al-Azhar</h4>
+            <p>Jl. Sisingamangaraja No.1, Kebayoran Baru, Jakarta Selatan, DKI Jakarta 12110</p>
+          </div>
+          <a class="btn straddle" href="https://maps.google.com/?q=Masjid+Agung+Al-Azhar+Jakarta" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg> Location</a>
+          <img class="card-ped-l animate-loop" data-orn="flower-4" src="assets/img/pedestal.webp" alt="" />
+          <img class="card-ped-r animate-loop" data-orn="flower-5" src="assets/img/pedestal.webp" alt="" />
+        </div>
+      </div>
+
+      <!-- Event 2 -->
+      <div class="event">
+        <div class="event-top">
+          <img class="event-arch" src="assets/img/arch.webp" alt="" />
+          <div class="event-time" data-anim="fade">
+            <h3>Resepsi</h3>
+            <p>Saturday,</p>
+            <b class="day">08</b>
+            <i class="hair"></i>
+            <p>May 2027</p>
+            <p class="hour">11:00 - 14:00 WIB</p>
+          </div>
+          <img class="ev-fl-l animate-loop" data-anim="lambai" data-anim-duration="4800ms" data-orn="flower-1" src="assets/img/peony.webp" alt="" />
+          <img class="ev-fl-r animate-loop" data-anim="lambai" data-anim-duration="4800ms" data-orn="flower-1" src="assets/img/peony.webp" alt="" />
+        </div>
+        <div class="event-card" data-anim="fade-up">
+          <svg class="ribbon" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M10 78 Q150 -40 290 78" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+          </svg>
+          <div class="ribbon-flowers"><svg><use href="#petal4"/></svg><svg><use href="#petal4"/></svg><svg><use href="#petal4"/></svg></div>
+          <div class="dress" data-anim="zoom-out">
+            <p class="dress-title">Dress Code :</p>
+            <p>We kindly ask that you wear these colors to our special day</p>
+            <div class="swatches">
+              <i style="--c:#F6D6DC"></i><i style="--c:#EFB8C4"></i><i style="--c:#E59AAE"></i><i style="--c:#D47A93"></i><i style="--c:#B85B78"></i>
+              <i style="--c:#FBEDE3"></i><i style="--c:#F1DCC8"></i><i style="--c:#E6C9B0"></i><i style="--c:#D9B79B"></i><i style="--c:#C8A386"></i>
+            </div>
+            <p class="small">Any kind of pastel</p>
+          </div>
+          <div class="place">
+            <div class="ribbon-venue" data-animationloop="keyframe">
+              <div data-anim="zoom-out">
+                <svg viewBox="0 0 560 560" aria-hidden="true">
+                  <g class="pin-head">
+                    <path class="st0" d="M273.3,48.3c34.1,0,66.1,13.3,90.3,37.4c24.1,24.1,37.4,56.2,37.4,90.3c0,93.4-63.7,165.3-105.8,212.8c-4.4,4.9-8.5,9.6-12.3,14c-2.9,3.4-6.3,5.2-9.5,5.2c-4.1,0-7.4-2.8-9.4-5.2c-4.6-5.3-9.4-10.7-14.5-16.5c-20.4-23-43.5-49.1-63-80c-22.1-35-34.9-69.1-39.2-104.3c-4.8-39.7,6.8-79.6,31.9-109.4c22.5-26.7,53.5-42.4,87.3-44.2C268.7,48.4,271.1,48.3,273.3,48.3 M273.3,29.3c-2.6,0-5.2,0.1-7.8,0.2c-87.5,4.6-147.7,87.9-137.1,174.9c11.7,96.3,80.1,163.3,121.1,210.8c6.8,7.8,15.3,11.8,23.8,11.8c8.6,0,17.1-3.9,23.9-11.8C338.4,367.6,420,286.7,420,176C420,95,354.3,29.3,273.3,29.3L273.3,29.3z"/>
+                    <path class="st0" d="M275.1,118c30.6,0,55.5,24.9,55.5,55.5S305.7,229,275.1,229s-55.5-24.9-55.5-55.5S244.5,118,275.1,118 M275.1,99c-41.1,0-74.5,33.3-74.5,74.5S234,248,275.1,248s74.5-33.3,74.5-74.5S316.2,99,275.1,99L275.1,99z"/>
+                  </g>
+                  <ellipse class="st1" cx="272.8" cy="437.9" rx="146.4" ry="40.9"/>
+                  <ellipse class="st0 dot" cx="273.6" cy="437.9" rx="63.1" ry="17"/>
+                </svg>
+              </div>
+            </div>
+            <h4>The Glass House Ballroom</h4>
+            <p>Jl. Jend. Hartono, Jakarta Pusat, DKI Jakarta 10220</p>
+          </div>
+          <a class="btn straddle" href="https://maps.google.com/?q=Jl.+Jend.+Sudirman+Kav.+1+Jakarta" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg> Location</a>
+          <img class="card-ped-l animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-4" src="assets/img/pedestal.webp" alt="" />
+          <img class="card-ped-r animate-loop" data-anim="lambai" data-anim-duration="4200ms" data-orn="flower-5" src="assets/img/pedestal.webp" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. RSVP -->
+    <section class="sec rsvp-sec bg-mist-sec" id="rsvp">
+      <div class="band-line top"></div>
+      <div class="deco corner-tl"><div class="orn-el" data-anim="slide-right"><img class="animate-loop" data-anim="lambai" data-anim-duration="4200ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div>
+      <div class="deco corner-tr"><div class="flip"><div class="orn-el" data-anim="slide-right"><img class="animate-loop" data-anim="lambai" data-anim-duration="4600ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div></div>
+      <img class="gunungan small animate-loop" data-anim="rotate180" data-anim-duration="4000ms" src="assets/img/gunungan.webp" alt="" />
+      <h2 class="title" data-anim="zoom-out">RSVP</h2>
+      <p class="sec-intro" data-anim="fade">Mohon konfirmasi kehadiran Anda melalui form di bawah ini.</p>
+      <form class="form" id="rsvpForm" autocomplete="on" data-anim="fade">
+        <input data-anim="zoom-in-up" data-anim-delay="500" type="text" name="name" placeholder="Name" required />
+        <input data-anim="zoom-in-up" data-anim-delay="500" type="email" name="email" placeholder="Email" />
+        <input data-anim="zoom-in-up" data-anim-delay="500" type="tel" name="phone" placeholder="Phone Number" />
+        <select data-anim="zoom-in-up" data-anim-delay="500" name="attend" required>
+          <option value="" disabled selected>Confirmation of Attendance</option>
+          <option value="Attend">Attend</option>
+          <option value="Not Attend">Not Attend</option>
+        </select>
+        <input data-anim="zoom-in-up" data-anim-delay="500" type="number" name="guest" min="1" max="5" placeholder="Number of Guest" />
+        <button data-anim="zoom-in-up" data-anim-delay="500" class="btn full" type="submit">Send</button>
+      </form>
+      <div class="floor short">
+        <img class="f-pampas-l animate-loop" data-anim="lambai" data-orn="flower-4" src="assets/img/lily.webp" alt="" />
+        <img class="f-fountain" src="assets/img/pancuran.webp" alt="" />
+        <img class="f-lily-r animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-5" src="assets/img/lily.webp" alt="" />
+        <img class="f-peony-l animate-loop" data-anim="lambai" data-anim-duration="5000ms" data-orn="flower-1" src="assets/img/peony.webp" alt="" />
+        <img class="f-peony-r animate-loop" data-anim="lambai" data-anim-duration="5000ms" data-orn="flower-1" src="assets/img/peony.webp" alt="" />
+      </div>
+    </section>
+
+    <!-- 7. WISHES -->
+    <section class="sec wishes-sec bg-mist-sec" id="wishes">
+      <div class="deco tree-l"><img class="animate-loop" data-anim="lambai" data-orn="tree" src="assets/img/pinkbush.webp" alt="" /></div>
+      <div class="deco tree-r"><img class="animate-loop" data-anim="lambai" data-anim-duration="5000ms" data-orn="tree" src="assets/img/pinkbush.webp" alt="" /></div>
+      <h2 class="title" data-anim="zoom-out">Wedding Wishes</h2>
+      <form class="form" id="wishForm" data-anim="zoom-out-up">
+        <input type="text" name="name" placeholder="Name" required />
+        <input type="text" name="address" placeholder="Address" />
+        <textarea name="msg" id="wishMsg" maxlength="300" rows="4" placeholder="Write your well wishes and prayers" required></textarea>
+        <p class="counter">Characters left: <span id="wishCount">300</span></p>
+        <button class="btn full" type="submit">Send</button>
+      </form>
+      <div class="wish-list" id="wishList"></div>
+    </section>
+
+    <!-- 8. E-GIFT -->
+    <section class="sec gift-sec" id="gift">
+      <div class="deco tree-l"><img class="animate-loop" data-anim="lambai" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div>
+      <div class="deco gift-fl-r"><img class="animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-5" src="assets/img/lily.webp" alt="" /></div>
+      <div class="gift-card">
+        <h2 class="title" data-anim="zoom-out">E-Angpao</h2>
+        <div class="tabs" role="tablist" data-anim="fade-up">
+          <button class="tab active" data-tab="angpao" role="tab"><svg><use href="#i-wallet"/></svg> E-Angpao</button>
+          <button class="tab" data-tab="registry" role="tab"><svg><use href="#i-gift"/></svg> Gift Registry</button>
+        </div>
+        <div class="tab-pane active" id="pane-angpao">
+          <p data-anim="fade-up">Bapak/Ibu/Saudara sekalian dapat memberikan hadiah digital kepada kedua mempelai melalui rekening di bawah ini.</p>
+          <div data-anim="fade-up"><button class="btn" id="btnGift"><svg><use href="#i-gift"/></svg> Send Gift</button></div>
+          <div class="banks" id="banks">
+            <div class="bank" data-anim="fade-down">
+              <p class="bank-name">BCA</p>
+              <p class="bank-no">1234 5678 90</p>
+              <p class="bank-holder">a.n. Dimas Aditya Pratama</p>
+              <button class="copy" data-copy="1234567890"><svg><use href="#i-copy"/></svg> Salin</button>
+            </div>
+            <div class="bank" data-anim="fade-down" data-anim-delay="100">
+              <p class="bank-name">Mandiri</p>
+              <p class="bank-no">0987 6543 2100</p>
+              <p class="bank-holder">a.n. Nadia Kirana Putri</p>
+              <button class="copy" data-copy="098765432100"><svg><use href="#i-copy"/></svg> Salin</button>
+            </div>
+          </div>
+        </div>
+        <div class="tab-pane" id="pane-registry">
+          <p>Kirim hadiah fisik ke alamat berikut:</p>
+          <div class="bank">
+            <p class="bank-name">Dimas &amp; Nadia</p>
+            <p class="bank-holder">Jl. Melati Indah No. 12, Kebayoran Baru, Jakarta Selatan 12120</p>
+            <button class="copy" data-copy="Jl. Melati Indah No. 12, Kebayoran Baru, Jakarta Selatan 12120"><svg><use href="#i-copy"/></svg> Salin Alamat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. APOLOGY -->
+    <section class="sec apology-sec" id="apology">
+      <div class="motif top"></div>
+      <div class="deco apo-l"><img class="animate-loop" data-anim="lambai" data-anim-duration="4600ms" data-orn="flower-2" src="assets/img/bouquet.webp" alt="" /></div>
+      <div class="deco apo-r"><img class="animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="flower-1" src="assets/img/pinkbush.webp" alt="" /></div>
+      <div class="oval-card">
+        <img class="seal-sm" src="assets/img/seal.webp" alt="" />
+        <h2 class="title" data-anim="zoom-out">Apology</h2>
+        <div data-anim="fade-up">
+          <p>Tanpa mengurangi rasa hormat, izinkan kami mengharapkan kehadiran Bapak/Ibu/Saudara/i melalui undangan digital ini. Mohon maaf apabila ada kesalahan penulisan nama dan gelar.</p>
+          <p style="margin-top:10px">Terima kasih.</p>
+        </div>
+      </div>
+      <div class="motif bottom"></div>
+    </section>
+
+    <!-- 10. LIVE STREAMING -->
+    <section class="sec stream-sec bg-mist-sec" id="stream">
+      <div class="deco corner-tl"><div class="orn-el" data-anim="slide-right"><img class="animate-loop" data-anim="lambai" data-anim-duration="4300ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div>
+      <div class="deco corner-tr"><div class="flip"><div class="orn-el" data-anim="slide-right"><img class="animate-loop" data-anim="lambai" data-anim-duration="4500ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div></div>
+      <img class="gunungan small animate-loop" data-anim="rotate180" data-anim-duration="4000ms" src="assets/img/gunungan.webp" alt="" />
+      <h2 class="title" data-anim="zoom-out">Video Clip</h2>
+      <div class="oval-card tall" data-anim="fade-up">
+        <h3>Clip</h3>
+        <p>08.00 - Akad Nikah</p>
+        <p>11.00 - Resepsi</p>
+        <h3>Story Clip</h3>
+        <p>Silakan menonton melalui YouTube Live mempelai untuk menyaksikan serangkaian acara pernikahan secara live.</p>
+      </div>
+      <div data-anim="zoom-out"><a class="btn" href="https://youtube.com/" target="_blank" rel="noopener"><svg><use href="#i-yt"/></svg> Join Youtube</a></div>
+      <div class="deco stream-ped-l"><img class="animate-loop" data-orn="flower-4" src="assets/img/pedestal.webp" alt="" /></div>
+      <div class="deco stream-ped-r"><img class="animate-loop" data-orn="flower-5" src="assets/img/pedestal.webp" alt="" /></div>
+    </section>
+
+    <!-- 11. THANK YOU -->
+    <section class="sec thank-sec" id="thanks">
+      <div class="deco corner-tl"><div class="orn-el" data-anim="slide-right"><img class="animate-loop" data-anim="lambai" data-anim-duration="4600ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div>
+      <div class="deco corner-tr"><div class="flip"><div class="orn-el" data-anim="slide-right"><img class="animate-loop" data-anim="lambai" data-anim-duration="4300ms" data-orn="branch-top" src="assets/img/sakura.webp" alt="" /></div></div></div>
+      <div class="deco side-l top"><img class="animate-loop" data-anim="lambai" data-anim-duration="4600ms" data-orn="tree" src="assets/img/pinkbush.webp" alt="" /></div>
+      <div class="deco side-r top"><img class="animate-loop" data-anim="lambai" data-anim-duration="4300ms" data-orn="tree" src="assets/img/pinkbush.webp" alt="" /></div>
+      <div class="thank-orn" data-anim="zoom-out">
+        <img class="gunungan small animate-loop" data-anim="rotate180" data-anim-duration="4200ms" src="assets/img/gunungan.webp" alt="" />
+      </div>
+      <div class="arch-card thank">
+        <div class="arch-bg" data-anim="slide-up">
+          <span class="chain l"></span><span class="chain r"></span>
+        </div>
+        <div class="thank-body">
+          <div class="oval-photo big" data-anim="fade-up" data-anim-delay="1500"><img src="assets/img/photos/gallery-3.webp" alt="Dimas &amp; Nadia" /></div>
+          <h2 class="title" data-anim="zoom-out" data-anim-delay="1500">Thank You</h2>
+          <div data-anim="fade-up" data-anim-delay="1500">
+            <p>Kami mengucapkan terima kasih kepada Bapak/Ibu/Saudara yang telah menghadiri seluruh rangkaian acara pernikahan kami. Semoga waktu yang diberikan oleh Bapak/Ibu/Saudara sekalian menjadi berkah dan manfaat yang kelak dibalas oleh Tuhan Yang Maha Esa. Terima kasih atas seluruh ucapan yang diberikan. Semoga kami menjadi pasangan yang berbahagia dunia dan akhirat :)</p>
+            <p class="sign">Dimas &amp; Nadia</p>
+          </div>
+        </div>
+      </div>
+      <div class="butterfly bf-4"><img src="assets/img/butterfly.webp" alt="" /></div>
+      <div class="floor">
+        <img class="f-pampas-l animate-loop" data-anim="lambai" data-orn="flower-4" src="assets/img/pampas.webp" alt="" />
+        <img class="f-pampas-r animate-loop" data-anim="lambai" data-orn="flower-4" src="assets/img/pampas.webp" alt="" />
+        <img class="f-bush-l animate-loop" data-anim="lambai" data-orn="flower-1" src="assets/img/pinkbush.webp" alt="" />
+        <img class="f-bush-r animate-loop" data-anim="lambai" data-orn="flower-1" src="assets/img/pinkbush.webp" alt="" />
+      </div>
+    </section>
+
+    <footer class="footer">Copyright ©2027 Anto Digstudio</footer>
+  </main>
+
+  <!-- music -->
+  <audio id="bgm" src="assets/music/audio6.m4a" loop preload="none"></audio>
+  <button class="music" id="musicBtn" aria-label="Musik"><svg class="ic-pause"><use href="#i-pause"/></svg><svg class="ic-play"><use href="#i-play"/></svg></button>
+
+  <!-- lightbox -->
+  <div class="lightbox" id="lightbox"><img alt="" /><button class="lb-close" aria-label="Tutup">×</button></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
